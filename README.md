@@ -1,5 +1,9 @@
 # Loom Fault Classification Using Vibration Data
 
+## Project Notebook
+
+- Google Colab Notebook: link - https://colab.research.google.com/drive/1p_kOl1FAFX28wH-qeUkzxa-cgCsl5fQX?usp=sharing
+  
 ## Project Overview
 This project focuses on identifying possible loom machine faults using vibration audio recordings and Machine Learning.
 
@@ -28,8 +32,7 @@ The dataset contains vibration recordings collected from loom machines along wit
 
 ## Model Evaluation
 The model was evaluated using test accuracy and a confusion matrix.
-
-**Test Accuracy:** [Insert the actual accuracy from your executed notebook.]
+ accuracy                           0.76        41
 
 ## Project Outcome
 This project demonstrates how audio-based vibration features can be used with Machine Learning to identify potential loom faults and support predictive maintenance.
